@@ -1,0 +1,32 @@
+# Local runtime configs, whitelists, and machine snapshots (contain user/machine specific data)
+config/
+backup/
+logs/
+
+# Third-party / local auxiliary tools (e.g. MCPR.exe)
+tools/
+
+# OS & temporary files
+*.log
+*.tmp
+*.bak
+.startupguard.lock
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Added by dsh-github-autopush
+.env
+.env.*
+!.env.example
+node_modules/
+__pycache__/
+.venv/
+venv/
+dist/
+build/
+*.pem
+*.key
+*.p12
+.credentials.yaml
+.tmp/
